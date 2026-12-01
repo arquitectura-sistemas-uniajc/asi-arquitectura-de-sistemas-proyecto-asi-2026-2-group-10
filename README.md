@@ -7,10 +7,27 @@ Proyecto enfocado en la arquitectura de un sistema de domicilios.
 
 ## 👥 Integrantes
 
-* **Alejandro Ceballos**
-* **Edward Fernandez**
+| Usuario de GitHub | Correo Institucional |
+| :--- | :--- |
+| **AlejandroCebM** | `alejandroceballos@estudiante.uniajc.edu.co` |
+| **Edward Fernandez** | `ejosephfernanez@estudiante.uniajc.edu.co` |
 
 ---
+
+## Enlaces de interes
+
+- [Requisitos No Funcionales (RNF)](docs/rnf.md)
+- [Despliegue](docs/proyecto/despliegue.md)
+- [ADR-redis](docs/adr/0001-redis-para-posiciones-de-repartidores.md)
+- [ADR-nginx](docs/adr/0002-nginx-como-unico-punto-de-entrada.md)
+- [ADR-ec2](docs/adr/0003-una-ec2-con-docker-compose.md)
+
+### Diagramas
+
+- [Nivel 1: Contexto del Sistema](docs/Arquitectura/Envios%20Ya!%20Contexto.png)
+- [Nivel 2: Contenedores]()
+- [Nivel 3: Componentes](docs/Arquitectura/EnvioYa_Componentes.drawio.png)
+- [Despliegue](docs/Arquitectura/despliegue.drawio.png)
 
 ## Contexto del Proyecto y Reto Arquitectónico
 
