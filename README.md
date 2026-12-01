@@ -17,14 +17,17 @@ Proyecto enfocado en la arquitectura de un sistema de domicilios.
 ## Enlaces de interes
 
 - [Requisitos No Funcionales (RNF)](docs/rnf.md)
-- [Despliegue]()
-- [ADR]()
+- [Despliegue](docs/proyecto/despliegue.md)
+- [ADR-redis](docs/adr/0001-redis-para-posiciones-de-repartidores.md)
+- [ADR-nginx](docs/adr/0002-nginx-como-unico-punto-de-entrada.md)
+- [ADR-ec2](docs/adr/0003-una-ec2-con-docker-compose.md)
 
-### Diagramas C4
+### Diagramas
 
 - [Nivel 1: Contexto del Sistema](docs/Arquitectura/Envios%20Ya!%20Contexto.png)
 - [Nivel 2: Contenedores]()
-- [Nivel 3: Componentes]()
+- [Nivel 3: Componentes](docs/Arquitectura/EnvioYa_Componentes.drawio.png)
+- [Despliegue](docs/Arquitectura/despliegue.drawio.png)
 
 ## Contexto del Proyecto y Reto Arquitectónico
 
