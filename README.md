@@ -7,10 +7,24 @@ Proyecto enfocado en la arquitectura de un sistema de domicilios.
 
 ## 👥 Integrantes
 
-* **Alejandro Ceballos**
-* **Edward Fernandez**
+| Usuario de GitHub | Correo Institucional |
+| :--- | :--- |
+| **AlejandroCebM** | `alejandroceballos@estudiante.uniajc.edu.co` |
+| **Edward Fernandez** | `ejosephfernanez@estudiante.uniajc.edu.co` |
 
 ---
+
+## Enlaces de interes
+
+- [Requisitos No Funcionales (RNF)](docs/rnf.md)
+- [Despliegue]()
+- [ADR]()
+
+### Diagramas C4
+
+- [Nivel 1: Contexto del Sistema](docs/Arquitectura/Envios%20Ya!%20Contexto.png)
+- [Nivel 2: Contenedores]()
+- [Nivel 3: Componentes]()
 
 ## Contexto del Proyecto y Reto Arquitectónico
 
