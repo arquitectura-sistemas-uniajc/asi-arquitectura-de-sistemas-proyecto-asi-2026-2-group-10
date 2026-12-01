@@ -4,7 +4,6 @@
 - **Fecha del despliegue:** 24 y 25 de noviembre de 2026
 - **Cuenta:** ASI-G10-EnvioYa (Ready Set Build)
 - **Estado actual:** instancia **detenida** (no terminada). La VPC y la red siguen creadas.
-- **Diagramas:** [despliegue](arquitectura/despliegue.png) · [red](arquitectura/red.png)
 
 ## Recursos creados
 
@@ -22,7 +21,6 @@
 
 La IP pública cambia cada vez que se detiene y se enciende la instancia (no hay IP elástica). Durante las pruebas fue 3.135.190.231 y, tras reiniciar, 18.222.115.120.
 
-![Mapa de recursos](despliegue/resource-map.png)
 
 ## Grupo de seguridad enviosya-web-sg
 
@@ -47,11 +45,6 @@ Pruebas adicionales en local con `docker compose`:
 - Desde el proxy, `nc -zv db 5432` falla con «bad address 'db'»: el proxy ni siquiera resuelve el nombre de la base, que solo es visible para la api.
 - Desde la api, `wget https://example.com` falla con «bad address»: la api no tiene salida a internet.
 
-![health](despliegue/prueba-health.png)
-![puerto 3000](despliegue/prueba-3000.png)
-![puerto 5432](despliegue/prueba-5432.png)
-![docker compose ps](despliegue/compose-ps.png)
-![instancia detenida](despliegue/stopped.png)
 
 ## Costo mensual estimado
 
